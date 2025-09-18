@@ -1,0 +1,456 @@
+
+
+                                            <fieldset class="login" style="border: none" id="myTxtbx">
+                                                <span id="MainContent_lblFacilityName" style="font-weight:bold;">Siskin Hospital for Physical Rehabilitation</span>
+
+                                                <br>
+                                                <table width="98%" class="boldTable" style="margin: auto; padding: 0px;">
+
+
+                                                    <tr>
+                                                        <td class="firstColumn">Data Year:
+                                                                <span id="lblYear">2024</span>
+                                                        </td>
+                                                        <td class="restColumn">Data Quarter:
+                                                                <span id="lblQuarter">4</span>
+                                                        </td>
+                                                        <td class="restColumn"></td>
+                                                        <td class="restColumn"># of Beds:
+                                                                <span id="lblNoOfBeds">96</span>
+                                                        </td>
+                                                        <td class="restColumn"></td>
+                                                        <td></td>
+                                                    </tr>
+
+
+
+
+                                                    <tr>
+                                                        <td class="firstColumnFilled" style="color: White;">
+                                                            <img src="../../Images/Expand.png" id="img_PDays_Discharges" height="12px" width="12px" onclick="doExpandCollapse('rowPDays_Discharges','img_PDays_Discharges');" class="accordImage">&nbsp;&nbsp;Metrics <img id="spanMetricGeneral" src="../../Images/pop-out.png" alt="Img">
+                                                        </td>
+
+
+
+    <td class="restColumnFilled" style="color: White">
+        <span id="MainContent_MonthQuarter1_lblMonth1">October</span>
+    </td>
+    <td class="restColumnFilled" style="color: White">
+        <span id="MainContent_MonthQuarter1_lblMonth2">November</span>
+    </td>
+    <td class="restColumnFilled" style="color: White">
+        <span id="MainContent_MonthQuarter1_lblMonth3">December</span>
+    </td>
+    <td class="restColumnFilled" style="color: White">
+        Quarter
+        <span id="MainContent_MonthQuarter1_lblQuarterNo">4</span>
+    </td>
+    <td>
+    </td>
+
+
+                                                    </tr>
+                                                    <tr id="rowPDays_Discharges" style="display: table-row;">
+                                                        <td class="firstColumn" style="vertical-align: top;">
+                                                            <font size="1px">Total Patient Days</font>
+                                                            <span id="lblMandate_PatientDays" style="color:Red;">*</span>
+                                                            <br>
+                                                            <br>
+                                                            <font size="1px">Total Discharges</font>
+                                                            <span id="lblMandaye_Discharges" style="color:Red;">*</span>
+                                                        </td>
+
+                                                        <td class="restColumn">
+                                                            <input name="ctl00$MainContent$txtPatientDays1" type="text" value="2098" maxlength="5" id="txtPatientDays1" tabindex="5" class="data" onblur="doPatientDays_TextChanged();" style="border-color:;">
+
+                                                            <br>
+                                                            <input name="ctl00$MainContent$txtDischarges1" type="text" value="160" maxlength="5" id="txtDischarges1" tabindex="8" class="data" onblur="doDischarges_TextChanged();" style="border-color:;">
+
+                                                        </td>
+
+                                                        <td class="restColumn">
+                                                            <input name="ctl00$MainContent$txtPatientDays2" type="text" value="2280" maxlength="5" id="txtPatientDays2" tabindex="6" class="data" onblur="doPatientDays_TextChanged();" style="border-color:;">
+
+                                                            <br>
+                                                            <input name="ctl00$MainContent$txtDischarges2" type="text" value="171" maxlength="5" id="txtDischarges2" tabindex="9" class="data" onblur="doDischarges_TextChanged();" style="border-color:;">
+
+                                                        </td>
+
+                                                        <td class="restColumn">
+                                                            <input name="ctl00$MainContent$txtPatientDays3" type="text" value="2389" maxlength="5" id="txtPatientDays3" tabindex="7" class="data" onblur="doPatientDays_TextChanged();" style="border-color:;">
+
+                                                            <br>
+                                                            <input name="ctl00$MainContent$txtDischarges3" type="text" value="162" maxlength="5" id="txtDischarges3" tabindex="10" class="data" onblur="doDischarges_TextChanged();" style="border-color:;">
+
+                                                        </td>
+
+                                                        <td class="restColumn">
+                                                            <input name="ctl00$MainContent$txtPatientDays_QuarterTotal" type="text" value="6767" id="txtPatientDays_QuarterTotal" disabled="disabled" class="aspNetDisabled dataDisabled" style="border-color:;">
+                                                            <br>
+                                                            <input name="ctl00$MainContent$txtDischarges_QuarterTotal" type="text" value="493" id="txtDischarges_QuarterTotal" disabled="disabled" class="aspNetDisabled dataDisabled" style="border-color:;">
+                                                        </td>
+                                                    </tr>
+
+
+
+                                                    <tr>
+                                                        <td class="firstColumnFilled" style="color: White">
+                                                            <img src="../../Images/Expand.png" id="imgDACE" height="12px" width="12px" onclick="doExpandCollapse('rowDACE','imgDACE');" class="accordImage">&nbsp;&nbsp;Discharges to Acute Care - Early <img id="spanMetricDtac" src="../../Images/pop-out.png" alt="Img"></td>
+
+
+
+    <td class="restColumnFilled" style="color: White">
+        <span id="MainContent_MonthQuarter2_lblMonth1">October</span>
+    </td>
+    <td class="restColumnFilled" style="color: White">
+        <span id="MainContent_MonthQuarter2_lblMonth2">November</span>
+    </td>
+    <td class="restColumnFilled" style="color: White">
+        <span id="MainContent_MonthQuarter2_lblMonth3">December</span>
+    </td>
+    <td class="restColumnFilled" style="color: White">
+        Quarter
+        <span id="MainContent_MonthQuarter2_lblQuarterNo">4</span>
+    </td>
+    <td>
+    </td>
+
+
+                                                    </tr>
+                                                    <tr id="rowDACE" style="display: table-row;">
+                                                        <td class="firstColumn" style="vertical-align: top;">
+                                                            <span style="display:inline-block;color:Red;font-weight:normal;width:100%;"><label for="chkNDDACE">No Data</label><input id="chkNDDACE" type="checkbox" name="ctl00$MainContent$chkNDDACE" onclick="doEnable_DisableDataTextBoxes(this,[&#39;txtDACE1&#39;,&#39;txtDACE2&#39;,&#39;txtDACE3&#39;,&#39;txtDACE_QuarterTotal&#39;],
+                                                                    [&#39;txtDACEPercent1&#39;,&#39;txtDACEPercent2&#39;,&#39;txtDACEPercent3&#39;,&#39;txtDACEPercent_QuarterTotal&#39;]);" tabindex="11"></span>
+                                                            <br>
+                                                            <br>
+                                                            <font size="1px"># of Patients Discharged to acute care on or before rehab day #3</font>
+                                                            <br>
+                                                            <br>
+                                                            <font size="1px"><i>Percent of Early Acute Care Discharges</i></font>
+                                                            <br>
+                                                        </td>
+
+                                                        <td class="restColumn">
+                                                            <br>
+                                                            <br>
+                                                            <br>
+                                                            <input name="ctl00$MainContent$txtDACE1" type="text" value="5" maxlength="5" id="txtDACE1" tabindex="12" class="data" onblur="doDischargeAcuteCare_TextChanged(&#39;txtDACE1&#39;,&#39;txtDACE2&#39;,&#39;txtDACE3&#39;,&#39;txtDACE_QuarterTotal&#39;,&#39;txtDACEPercent1&#39;,
+                                                                    &#39;txtDACEPercent_QuarterTotal&#39;,&#39;Discharges to Acute Care - Early must be a valid number!&#39;,&#39;txtDischarges1&#39;,&#39;txtDischarges_QuarterTotal&#39;);" style="border-color:;">
+
+                                                            <br>
+                                                            <input name="ctl00$MainContent$txtDACEPercent1" type="text" value="3.12" id="txtDACEPercent1" disabled="disabled" class="aspNetDisabled dataDisabled" style="border-color:;">
+                                                            % </td>
+
+                                                        <td class="restColumn">
+                                                            <br>
+                                                            <br>
+                                                            <br>
+                                                            <input name="ctl00$MainContent$txtDACE2" type="text" value="6" maxlength="5" id="txtDACE2" tabindex="13" class="data" onblur="doDischargeAcuteCare_TextChanged(&#39;txtDACE2&#39;,&#39;txtDACE1&#39;,&#39;txtDACE3&#39;,&#39;txtDACE_QuarterTotal&#39;,&#39;txtDACEPercent2&#39;,
+                                                                    &#39;txtDACEPercent_QuarterTotal&#39;,&#39;Discharges to Acute Care - Early must be a valid number!&#39;,&#39;txtDischarges2&#39;,&#39;txtDischarges_QuarterTotal&#39;);" style="border-color:;">
+
+                                                            <br>
+                                                            <input name="ctl00$MainContent$txtDACEPercent2" type="text" value="3.51" id="txtDACEPercent2" disabled="disabled" class="aspNetDisabled dataDisabled" style="border-color:;">
+                                                            % </td>
+
+                                                        <td class="restColumn">
+                                                            <br>
+                                                            <br>
+                                                            <br>
+                                                            <input name="ctl00$MainContent$txtDACE3" type="text" value="5" maxlength="5" id="txtDACE3" tabindex="14" class="data" onblur="doDischargeAcuteCare_TextChanged(&#39;txtDACE3&#39;,&#39;txtDACE1&#39;,&#39;txtDACE2&#39;,&#39;txtDACE_QuarterTotal&#39;,&#39;txtDACEPercent3&#39;,
+                                                                    &#39;txtDACEPercent_QuarterTotal&#39;,&#39;Discharges to Acute Care - Early must be a valid number!&#39;,&#39;txtDischarges3&#39;,&#39;txtDischarges_QuarterTotal&#39;);" style="border-color:;">
+
+                                                            <br>
+                                                            <input name="ctl00$MainContent$txtDACEPercent3" type="text" value="3.09" id="txtDACEPercent3" disabled="disabled" class="aspNetDisabled dataDisabled" style="border-color:;">
+                                                            % </td>
+
+                                                        <td class="restColumn">
+                                                            <br>
+                                                            <br>
+                                                            <br>
+                                                            <input name="ctl00$MainContent$txtDACE_QuarterTotal" type="text" value="16" id="txtDACE_QuarterTotal" disabled="disabled" class="aspNetDisabled dataDisabled" style="border-color:;">
+                                                            <br>
+                                                            <input name="ctl00$MainContent$txtDACEPercent_QuarterTotal" type="text" value="3.25" id="txtDACEPercent_QuarterTotal" disabled="disabled" class="aspNetDisabled dataDisabled" style="border-color:;">
+                                                            % </td>
+                                                    </tr>
+
+
+
+
+                                                    <tr>
+                                                        <td class="firstColumnFilled" style="color: white;">
+                                                            <img src="../../Images/Expand.png" id="imgDACL" height="12px" width="12px" onclick="doExpandCollapse('rowDACL','imgDACL');" class="accordImage">&nbsp;&nbspDischarges to Acute Care - Late <img id="spanMetricDtac1" src="../../Images/pop-out.png" alt="Img"> </td>
+
+
+
+    <td class="restColumnFilled" style="color: White">
+        <span id="MainContent_MonthQuarter3_lblMonth1">October</span>
+    </td>
+    <td class="restColumnFilled" style="color: White">
+        <span id="MainContent_MonthQuarter3_lblMonth2">November</span>
+    </td>
+    <td class="restColumnFilled" style="color: White">
+        <span id="MainContent_MonthQuarter3_lblMonth3">December</span>
+    </td>
+    <td class="restColumnFilled" style="color: White">
+        Quarter
+        <span id="MainContent_MonthQuarter3_lblQuarterNo">4</span>
+    </td>
+    <td>
+    </td>
+
+
+                                                    </tr>
+                                                    <tr id="rowDACL" style="display: table-row;">
+                                                        <td class="firstColumn" style="vertical-align: top;">
+                                                            <span style="color:Red;font-weight:normal;"><label for="chkDACL">No Data</label><input id="chkDACL" type="checkbox" name="ctl00$MainContent$chkDACL" onclick="doEnable_DisableDataTextBoxes(this,[&#39;txtDACL1&#39;,&#39;txtDACL2&#39;,&#39;txtDACL3&#39;,&#39;txtDACL_QuarterTotal&#39;],
+                                                                   [&#39;txtDACLPercent1&#39;,&#39;txtDACLPercent2&#39;,&#39;txtDACLPercent3&#39;,&#39;txtDACLPercent_QuarterTotal&#39;]);" tabindex="15"></span>
+                                                            <br>
+                                                            <br>
+                                                            <font size="1px"># of Patients Discharged to acute care after rehab day #3</font>
+                                                            <br>
+                                                            <br>
+                                                            <font size="1px"><i>Percent of Late Acute Care Discharges</i></font>
+                                                            <br>
+                                                        </td>
+
+                                                        <td class="restColumn">
+                                                            <br>
+                                                            <br>
+                                                            <br>
+                                                            <input name="ctl00$MainContent$txtDACL1" type="text" value="11" maxlength="5" id="txtDACL1" tabindex="16" class="data" onblur="doDischargeAcuteCare_TextChanged(&#39;txtDACL1&#39;,&#39;txtDACL2&#39;,&#39;txtDACL3&#39;,&#39;txtDACL_QuarterTotal&#39;,&#39;txtDACLPercent1&#39;,
+                                                                    &#39;txtDACLPercent_QuarterTotal&#39;,&#39;Discharges to Acute Care - Late must be a valid number!&#39;,&#39;txtDischarges1&#39;,&#39;txtDischarges_QuarterTotal&#39;);" style="border-color:;">
+
+                                                            <br>
+                                                            <input name="ctl00$MainContent$txtDACLPercent1" type="text" value="6.88" id="txtDACLPercent1" disabled="disabled" class="aspNetDisabled dataDisabled" style="border-color:;">
+                                                            % </td>
+
+                                                        <td class="restColumn">
+                                                            <br>
+                                                            <br>
+                                                            <br>
+                                                            <input name="ctl00$MainContent$txtDACL2" type="text" value="18" maxlength="5" id="txtDACL2" tabindex="17" class="data" onblur="doDischargeAcuteCare_TextChanged(&#39;txtDACL2&#39;,&#39;txtDACL1&#39;,&#39;txtDACL3&#39;,&#39;txtDACL_QuarterTotal&#39;,&#39;txtDACLPercent2&#39;,
+                                                                    &#39;txtDACLPercent_QuarterTotal&#39;,&#39;Discharges to Acute Care - Late must be a valid number!&#39;,&#39;txtDischarges2&#39;,&#39;txtDischarges_QuarterTotal&#39;);" style="border-color:;">
+
+                                                            <br>
+                                                            <input name="ctl00$MainContent$txtDACLPercent2" type="text" value="10.53" id="txtDACLPercent2" disabled="disabled" class="aspNetDisabled dataDisabled" style="border-color:;">
+                                                            % </td>
+
+                                                        <td class="restColumn">
+                                                            <br>
+                                                            <br>
+                                                            <br>
+                                                            <input name="ctl00$MainContent$txtDACL3" type="text" value="12" maxlength="5" id="txtDACL3" tabindex="18" class="data" onblur="doDischargeAcuteCare_TextChanged(&#39;txtDACL3&#39;,&#39;txtDACL1&#39;,&#39;txtDACL2&#39;,&#39;txtDACL_QuarterTotal&#39;,&#39;txtDACLPercent3&#39;,
+                                                                    &#39;txtDACLPercent_QuarterTotal&#39;,&#39;Discharges to Acute Care - Late must be a valid number!&#39;,&#39;txtDischarges3&#39;,&#39;txtDischarges_QuarterTotal&#39;);" style="border-color:;">
+
+                                                            <br>
+                                                            <input name="ctl00$MainContent$txtDACLPercent3" type="text" value="7.41" id="txtDACLPercent3" disabled="disabled" class="aspNetDisabled dataDisabled" style="border-color:;">
+                                                            % </td>
+
+                                                        <td class="restColumn">
+                                                            <br>
+                                                            <br>
+                                                            <br>
+                                                            <input name="ctl00$MainContent$txtDACL_QuarterTotal" type="text" value="41" id="txtDACL_QuarterTotal" disabled="disabled" class="aspNetDisabled dataDisabled" style="border-color:;">
+                                                            <br>
+                                                            <input name="ctl00$MainContent$txtDACLPercent_QuarterTotal" type="text" value="8.32" id="txtDACLPercent_QuarterTotal" disabled="disabled" class="aspNetDisabled dataDisabled" style="border-color:;">
+                                                            % </td>
+                                                    </tr>
+
+
+
+                                                    <tr>
+                                                        <td class="firstColumnFilled" style="color: white;">
+                                                            <img src="../../Images/Expand.png" id="imgDACP" height="12px" width="12px" onclick="doExpandCollapse('rowDACP','imgDACP');" class="accordImage">&nbsp;&nbsp;Discharges to Acute Care - Planned <img id="spanMetricDtac2" src="../../Images/pop-out.png" alt="Img"> </td>
+
+
+
+    <td class="restColumnFilled" style="color: White">
+        <span id="MainContent_MonthQuarter4_lblMonth1">October</span>
+    </td>
+    <td class="restColumnFilled" style="color: White">
+        <span id="MainContent_MonthQuarter4_lblMonth2">November</span>
+    </td>
+    <td class="restColumnFilled" style="color: White">
+        <span id="MainContent_MonthQuarter4_lblMonth3">December</span>
+    </td>
+    <td class="restColumnFilled" style="color: White">
+        Quarter
+        <span id="MainContent_MonthQuarter4_lblQuarterNo">4</span>
+    </td>
+    <td>
+    </td>
+
+
+                                                    </tr>
+                                                    <tr id="rowDACP" style="display: table-row;">
+                                                        <td class="firstColumn" style="vertical-align: top;">
+                                                            <span style="color:Red;font-weight:normal;"><label for="chkDACP">No Data</label><input id="chkDACP" type="checkbox" name="ctl00$MainContent$chkDACP" onclick="doEnable_DisableDataTextBoxes(this,[&#39;txtDACP1&#39;,&#39;txtDACP2&#39;,&#39;txtDACP3&#39;,&#39;txtDACP_QuarterTotal&#39;],
+                                                                   [&#39;txtDACPPercent1&#39;,&#39;txtDACPPercent2&#39;,&#39;txtDACPPercent3&#39;,&#39;txtDACPPercent_QuarterTotal&#39;]);" tabindex="19"></span>
+                                                            <br>
+                                                            <br>
+                                                            <font size="1px"># of Patients Discharged to Acute Care as planned</font>
+                                                            <br>
+                                                            <br>
+                                                            <font size="1px"><i>Percent of Planned Acute Care Discharges</i></font>
+                                                            <br>
+                                                        </td>
+
+                                                        <td class="restColumn">
+                                                            <br>
+                                                            <br>
+                                                            <br>
+                                                            <input name="ctl00$MainContent$txtDACP1" type="text" value="0" maxlength="5" id="txtDACP1" tabindex="20" class="data" onblur="doDischargeAcuteCare_TextChanged(&#39;txtDACP1&#39;,&#39;txtDACP2&#39;,&#39;txtDACP3&#39;,&#39;txtDACP_QuarterTotal&#39;,&#39;txtDACPPercent1&#39;,
+                                                                    &#39;txtDACPPercent_QuarterTotal&#39;,&#39;Discharges to Acute Care - Planned must be a valid number!&#39;,&#39;txtDischarges1&#39;,&#39;txtDischarges_QuarterTotal&#39;);" style="border-color:;">
+
+                                                            <br>
+                                                            <input name="ctl00$MainContent$txtDACPPercent1" type="text" value="0" id="txtDACPPercent1" disabled="disabled" class="aspNetDisabled dataDisabled" style="border-color:;">
+                                                            % </td>
+
+                                                        <td class="restColumn">
+                                                            <br>
+                                                            <br>
+                                                            <br>
+                                                            <input name="ctl00$MainContent$txtDACP2" type="text" value="0" maxlength="5" id="txtDACP2" tabindex="21" class="data" onblur="doDischargeAcuteCare_TextChanged(&#39;txtDACP2&#39;,&#39;txtDACP1&#39;,&#39;txtDACP3&#39;,&#39;txtDACP_QuarterTotal&#39;,&#39;txtDACPPercent2&#39;,
+                                                                    &#39;txtDACPPercent_QuarterTotal&#39;,&#39;Discharges to Acute Care - Planned must be a valid number!&#39;,&#39;txtDischarges2&#39;,&#39;txtDischarges_QuarterTotal&#39;);" style="border-color:;">
+
+                                                            <br>
+                                                            <input name="ctl00$MainContent$txtDACPPercent2" type="text" value="0" id="txtDACPPercent2" disabled="disabled" class="aspNetDisabled dataDisabled" style="border-color:;">
+                                                            % </td>
+
+                                                        <td class="restColumn">
+                                                            <br>
+                                                            <br>
+                                                            <br>
+                                                            <input name="ctl00$MainContent$txtDACP3" type="text" value="0" maxlength="5" id="txtDACP3" tabindex="22" class="data" onblur="doDischargeAcuteCare_TextChanged(&#39;txtDACP3&#39;,&#39;txtDACP1&#39;,&#39;txtDACP2&#39;,&#39;txtDACP_QuarterTotal&#39;,&#39;txtDACPPercent3&#39;,
+                                                                    &#39;txtDACPPercent_QuarterTotal&#39;,&#39;Discharges to Acute Care - Planned must be a valid number!&#39;,&#39;txtDischarges3&#39;,&#39;txtDischarges_QuarterTotal&#39;);" style="border-color:;">
+
+                                                            <br>
+                                                            <input name="ctl00$MainContent$txtDACPPercent3" type="text" value="0" id="txtDACPPercent3" disabled="disabled" class="aspNetDisabled dataDisabled" style="border-color:;">
+                                                            % </td>
+
+                                                        <td class="restColumn">
+                                                            <br>
+                                                            <br>
+                                                            <br>
+                                                            <input name="ctl00$MainContent$txtDACP_QuarterTotal" type="text" value="0" id="txtDACP_QuarterTotal" disabled="disabled" class="aspNetDisabled dataDisabled" style="border-color:;">
+                                                            <br>
+                                                            <input name="ctl00$MainContent$txtDACPPercent_QuarterTotal" type="text" value="0" id="txtDACPPercent_QuarterTotal" disabled="disabled" class="aspNetDisabled dataDisabled" style="border-color:;">
+                                                            % </td>
+                                                    </tr>
+
+
+
+
+                                                    <tr>
+                                                        <td class="firstColumnFilled" style="color: white;">
+                                                            <img src="../../Images/Expand.png" id="imgINTS" height="12px" width="12px" onclick="doExpandCollapse('rowINTS','imgINTS');" class="accordImage">&nbsp;&nbsp;Interrupted Stays <img id="spanMetricINTS" src="../../Images/pop-out.png" alt="Img"> </td>
+
+
+
+    <td class="restColumnFilled" style="color: White">
+        <span id="MainContent_MonthQuarter19_lblMonth1">October</span>
+    </td>
+    <td class="restColumnFilled" style="color: White">
+        <span id="MainContent_MonthQuarter19_lblMonth2">November</span>
+    </td>
+    <td class="restColumnFilled" style="color: White">
+        <span id="MainContent_MonthQuarter19_lblMonth3">December</span>
+    </td>
+    <td class="restColumnFilled" style="color: White">
+        Quarter
+        <span id="MainContent_MonthQuarter19_lblQuarterNo">4</span>
+    </td>
+    <td>
+    </td>
+
+
+                                                    </tr>
+                                                    <tr id="rowINTS" style="display: table-row;">
+                                                        <td class="firstColumn" style="vertical-align: top;">
+                                                            <span style="color:Red;font-weight:normal;"><label for="chkINTS">No Data</label><input id="chkINTS" type="checkbox" name="ctl00$MainContent$chkINTS" onclick="doEnable_DisableDataTextBoxes(this,[&#39;txtINTS1&#39;,&#39;txtINTS2&#39;,&#39;txtINTS3&#39;,&#39;txtINTS_QuarterTotal&#39;],
+                                                                   [&#39;txtINTSPercent1&#39;,&#39;txtINTSPercent2&#39;,&#39;txtINTSPercent3&#39;,&#39;txtINTSPercent_QuarterTotal&#39;]);" tabindex="19"></span>
+                                                            <br>
+                                                            <br>
+                                                            <font size="1px"># of Patients with an Interrupted Stay</font>
+                                                            <br>
+                                                            <br>
+                                                            <font size="1px"><i>Percent of Patients with an Interrupted Stay</i></font>
+                                                            <br>
+                                                        </td>
+
+                                                        <td class="restColumn">
+                                                            <br>
+                                                            <br>
+                                                            <br>
+                                                            <input name="ctl00$MainContent$txtINTS1" type="text" value="4" maxlength="5" id="txtINTS1" tabindex="20" class="data" onblur="doInterruptedStays_TextChanged(&#39;txtINTS1&#39;,&#39;txtINTS2&#39;,&#39;txtINTS3&#39;,&#39;txtINTS_QuarterTotal&#39;,&#39;txtINTSPercent1&#39;,
+                                                                    &#39;txtINTSPercent_QuarterTotal&#39;,&#39;Interrupted Stays must be a valid number!&#39;,&#39;txtDischarges1&#39;,&#39;txtDischarges_QuarterTotal&#39;);" style="border-color:;">
+
+                                                            <br>
+                                                            <input name="ctl00$MainContent$txtINTSPercent1" type="text" value="2.5" id="txtINTSPercent1" disabled="disabled" class="aspNetDisabled dataDisabled" style="border-color:;">
+                                                            % </td>
+
+                                                        <td class="restColumn">
+                                                            <br>
+                                                            <br>
+                                                            <br>
+                                                            <input name="ctl00$MainContent$txtINTS2" type="text" value="5" maxlength="5" id="txtINTS2" tabindex="21" class="data" onblur="doInterruptedStays_TextChanged(&#39;txtINTS2&#39;,&#39;txtINTS1&#39;,&#39;txtINTS3&#39;,&#39;txtINTS_QuarterTotal&#39;,&#39;txtINTSPercent2&#39;,
+                                                                    &#39;txtINTSPercent_QuarterTotal&#39;,&#39;Interrupted Stays must be a valid number!&#39;,&#39;txtDischarges2&#39;,&#39;txtDischarges_QuarterTotal&#39;);" style="border-color:;">
+
+                                                            <br>
+                                                            <input name="ctl00$MainContent$txtINTSPercent2" type="text" value="2.92" id="txtINTSPercent2" disabled="disabled" class="aspNetDisabled dataDisabled" style="border-color:;">
+                                                            % </td>
+
+                                                        <td class="restColumn">
+                                                            <br>
+                                                            <br>
+                                                            <br>
+                                                            <input name="ctl00$MainContent$txtINTS3" type="text" value="3" maxlength="5" id="txtINTS3" tabindex="22" class="data" onblur="doInterruptedStays_TextChanged(&#39;txtINTS3&#39;,&#39;txtINTS1&#39;,&#39;txtINTS2&#39;,&#39;txtINTS_QuarterTotal&#39;,&#39;txtINTSPercent3&#39;,
+                                                                    &#39;txtINTSPercent_QuarterTotal&#39;,&#39;Interrupted Stays must be a valid number!&#39;,&#39;txtDischarges3&#39;,&#39;txtDischarges_QuarterTotal&#39;);" style="border-color:;">
+
+                                                            <br>
+                                                            <input name="ctl00$MainContent$txtINTSPercent3" type="text" value="1.85" id="txtINTSPercent3" disabled="disabled" class="aspNetDisabled dataDisabled" style="border-color:;">
+                                                            % </td>
+
+                                                        <td class="restColumn">
+                                                            <br>
+                                                            <br>
+                                                            <br>
+                                                            <input name="ctl00$MainContent$txtINTS_QuarterTotal" type="text" value="12" id="txtINTS_QuarterTotal" disabled="disabled" class="aspNetDisabled dataDisabled" style="border-color:;">
+                                                            <br>
+                                                            <input name="ctl00$MainContent$txtINTSPercent_QuarterTotal" type="text" value="2.43" id="txtINTSPercent_QuarterTotal" disabled="disabled" class="aspNetDisabled dataDisabled" style="border-color:;">
+                                                            % </td>
+                                                    </tr>
+
+
+
+
+                                                    <tr>
+                                                        <td class="firstColumnFilled" style="color: white;">
+                                                            <img src="../../Images/Expand.png" id="imgRestraint" height="12px" width="12px" onclick="doExpandCollapse('rowRestraint','imgRestraint');" class="accordImage">&nbsp;&nbsp;Physical Restraints Usage <img id="spanMetricRestraint" src="../../Images/pop-out.png" alt="Img"></td>
+
+
+
+    <td class="restColumnFilled" style="color: White">
+        <span id="MainContent_MonthQuarter5_lblMonth1">October</span>
+    </td>
+    <td class="restColumnFilled" style="color: White">
+        <span id="MainContent_MonthQuarter5_lblMonth2">November</span>
+    </td>
+    <td class="restColumnFilled" style="color: White">
+        <span id="MainContent_MonthQuarter5_lblMonth3">December</span>
+    </td>
+    <td class="restColumnFilled" style="color: White">
+        Quarter
+        <span id="MainContent_MonthQuarter5_lblQuarterNo">4</span>
+    </td>
+    <td>
+    </td>
+
+
+                                                    </tr>
+                                                    <tr id="rowRestraint" style="display: table-row;">
+                                                        <td class="firstColumn" style="vertical-align: top;">
+
+                                                            <span style="display:inline-block;color:Red;font-weight:normal;width:100%;"><label for="chkRestraint">No Data</label><input id="chkRestraint" type="checkbox" name="ctl00$MainContent$chkRestraint" onclick="doEnable_DisableDataTextBoxes(this,[&#39;txtRestraint1&#39;,&#39;txtRestraint2&#39;,&#39;txtRestraint3&#39;,&#39;txtRestraint_QuarterTotal&#39;],
+                                                                   [&#39;txtRestraintRate1&#39;,&#39;txtRestraintRate2&#39;,&#39;txtRestraintRate3&#39;,&#39;txtRestraintRate_QuarterTotal&#39;]);" tabindex="23"></span>
+                                                            </td></tr></table></fieldset>
